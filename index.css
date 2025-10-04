@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+   background-color: #b76fdb;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  flex-direction: column;
+  align-items: center;
+  gap: 100px;
+}
+
+.title {
+  padding: 0px 34px;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-turns-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* space between span and button */
+  margin-top: 10px;
+}
+
+.game-turns-details span {
+  font-size: 22px;
+}
+
+.game-turns-details button {
+  padding: 4px 10px;   /* fixed typo: no pxpx */
+  background-color: #cb8eea;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  height: 32px;        /* smaller, normal button size */
+  border: 1px solid #ccc;
+}
+.game-turns-details button:hover {
+  background-color: #8446a2;
+}
+
+.game{
+    display: flex;
+    flex-direction: column;
+    .game-row{
+        display: flex;
+        align-items: center;
+        .box{
+          border: 2px solid black;
+          font-size: 8vw;
+          cursor: pointer;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          width: 10vw;
+          height: 10vw;  
+        }
+      .box-left{
+        border-left: 0px;
+      }
+      .box-right{
+        border-right: 0px;
+      }
+      .box-bottom{
+        border-bottom: 0px;
+      }
+      .box-top{
+        border-top: 0px;
+      }
+      .box:hover{
+        background-color: #cb8eea;
+      }
+    }
+}
